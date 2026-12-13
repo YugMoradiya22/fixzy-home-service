@@ -59,7 +59,7 @@ function MyBookings() {
       setFeedback({
         type: "error",
         text: !err.response
-          ? "Cannot reach backend server (port 3001). Please ensure the backend server and MongoDB Atlas connection are active."
+          ? `Cannot reach backend server (${API_BASE_URL}). If the Render server is waking up, please wait a few seconds and try again.`
           : err.response?.data?.message || "Could not load your bookings right now. Please try again.",
       });
     } finally {

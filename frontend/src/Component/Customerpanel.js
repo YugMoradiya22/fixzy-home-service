@@ -108,7 +108,7 @@ function Customerlogin({ defaultMode = "login" }) {
       if (!err.response) {
         setFeedback({
           type: "error",
-          text: "Cannot reach server. Please ensure the backend (port 3001) is running.",
+          text: `Cannot reach backend server (${API_BASE_URL}). If the Render server is waking up, please wait a few seconds and try again.`,
         });
       } else if (err.response?.status === 409) {
         setFeedback({
